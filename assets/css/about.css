@@ -1,6 +1,6 @@
 
 /* =========================================
-   IRA STAFF SACCO - ABOUT US PAGE
+   IRA SACCO - ABOUT US PAGE
 ========================================= */
 
 /* 1. CORE BRAND COLOURS */
@@ -82,7 +82,7 @@ img {
     padding: 100px 15px;
     background:
         linear-gradient(rgba(23,23,23,.88), rgba(23,23,23,.88)),
-        url("../images/image copy.png") center/cover no-repeat;
+        url("../images/hero-banner.png") center/cover no-repeat;
     color: var(--brand-white);
     border-bottom: 5px solid var(--brand-yellow);
 }

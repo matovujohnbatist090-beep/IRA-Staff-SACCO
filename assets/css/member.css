@@ -1,6 +1,6 @@
 
 /* =====================================
-   IRA STAFF SACCO MEMBERSHIP PAGE
+   IRA SACCO MEMBERSHIP PAGE
 ===================================== */
 
 /* CORE BRAND COLOURS */
@@ -107,7 +107,7 @@ body {
     color: var(--brand-white);
     background:
         linear-gradient(rgba(23, 23, 23, .88), rgba(23, 23, 23, .88)),
-        url("../images/image copy.png") center/cover no-repeat;
+        url("../images/hero-banner.png") center/cover no-repeat;
     border-bottom: 5px solid var(--brand-yellow);
 }
 
