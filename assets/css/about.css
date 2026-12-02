@@ -1,0 +1,499 @@
+
+/* =========================================
+   IRA STAFF SACCO - ABOUT US PAGE
+========================================= */
+
+/* 1. CORE BRAND COLOURS */
+:root {
+    --brand-red: #D71920;
+    --brand-yellow: #F2C300;
+    --brand-black: #171717;
+    --brand-white: #FFFFFF;
+
+    --light-grey: #F7F7F7;
+    --medium-grey: #777777;
+    --dark-grey: #444444;
+}
+
+/* 2. GENERAL STYLING */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: var(--brand-white);
+    color: var(--dark-grey);
+    line-height: 1.7;
+}
+
+img {
+    max-width: 100%;
+}
+
+/* 3. NAVBAR */
+.navbar {
+    background: var(--brand-white);
+    padding: 12px 0;
+}
+
+.logo {
+    width: 75px;
+    height: 65px;
+    object-fit: contain;
+}
+
+.navbar .nav-link {
+    color: var(--brand-black);
+    font-weight: 600;
+    margin: 0 8px;
+    transition: 0.3s;
+}
+
+.navbar .nav-link:hover,
+.navbar .nav-link.active {
+    color: var(--brand-red);
+}
+
+.btn-brand {
+    background: var(--brand-red);
+    color: var(--brand-white);
+    border: 2px solid var(--brand-red);
+    padding: 11px 22px;
+    border-radius: 5px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.btn-brand:hover {
+    background: var(--brand-black);
+    border-color: var(--brand-black);
+    color: var(--brand-white);
+}
+
+/* 4. HERO SECTION */
+.about-hero {
+    padding: 100px 15px;
+    background:
+        linear-gradient(rgba(23,23,23,.88), rgba(23,23,23,.88)),
+        url("../images/image copy.png") center/cover no-repeat;
+    color: var(--brand-white);
+    border-bottom: 5px solid var(--brand-yellow);
+}
+
+.hero-label {
+    color: var(--brand-yellow);
+    font-size: 14px;
+    font-weight: 700;
+    letter-spacing: 3px;
+}
+
+.about-hero h1 {
+    color: var(--brand-white);
+    font-size: clamp(35px, 5vw, 55px);
+    font-weight: 800;
+    margin: 15px 0;
+}
+
+.about-hero p {
+    color: #eeeeee;
+    font-size: 18px;
+}
+
+.breadcrumb-links {
+    margin-top: 20px;
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    color: var(--brand-white);
+}
+
+.breadcrumb-links a {
+    color: var(--brand-yellow);
+    text-decoration: none;
+}
+
+.breadcrumb-links a:hover {
+    text-decoration: underline;
+}
+
+/* 5. ABOUT US HEADING */
+.about-section {
+    background: var(--brand-white);
+    padding: 80px 0;
+}
+
+.about-heading {
+    margin-bottom: 55px;
+}
+
+.about-heading span,
+.section-label {
+    color: var(--brand-red);
+    font-size: 14px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.about-heading h2,
+.section-title {
+    color: var(--brand-black);
+    font-size: clamp(29px, 4vw, 40px);
+    font-weight: 800;
+    margin: 15px 0;
+}
+
+.about-heading p {
+    color: var(--medium-grey);
+    font-size: 19px;
+}
+
+/* 6. ABOUT US CARDS */
+.about-card {
+    height: 100%;
+    min-height: 265px;
+    padding: 35px 28px;
+    background: var(--brand-white);
+    border: 1px solid #eeeeee;
+    border-radius: 17px;
+    box-shadow: 0 12px 35px rgba(0,0,0,.05);
+    transition: all .3s ease;
+}
+
+.about-card i {
+    display: block;
+    color: var(--brand-red);
+    font-size: 28px;
+    margin-bottom: 12px;
+}
+
+.about-card h4 {
+    color: var(--brand-black);
+    font-size: 25px;
+    font-weight: 600;
+    margin-bottom: 12px;
+}
+
+.about-card p {
+    color: #555555;
+    font-size: 17px;
+    line-height: 1.8;
+    margin-bottom: 0;
+}
+
+.about-card:hover {
+    transform: translateY(-7px);
+    border-color: var(--brand-red);
+    box-shadow: 0 18px 40px rgba(0,0,0,.10);
+}
+
+/* 7. WHO WE ARE DETAILS */
+.who-section {
+    background: var(--light-grey);
+    padding: 80px 0;
+}
+
+.who-image {
+    position: relative;
+    overflow: hidden;
+    border-radius: 12px;
+    border-left: 6px solid var(--brand-red);
+    box-shadow: 0 10px 30px rgba(0,0,0,.10);
+}
+
+.who-image img {
+    width: 100%;
+    height: 420px;
+    object-fit: cover;
+    display: block;
+}
+
+.image-caption {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    padding: 25px;
+    color: var(--brand-white);
+    background: linear-gradient(transparent, rgba(0,0,0,.9));
+}
+
+.image-caption h4 {
+    color: var(--brand-yellow);
+    font-weight: 700;
+}
+
+.image-caption p {
+    margin-bottom: 0;
+    color: var(--brand-white);
+}
+
+.who-section .section-title {
+    line-height: 1.25;
+    margin-bottom: 20px;
+}
+
+.who-section p {
+    color: var(--dark-grey);
+    margin-bottom: 15px;
+}
+
+/* HIGHLIGHTS */
+.about-highlights {
+    margin-top: 20px;
+}
+
+.highlight-item {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 12px;
+    color: var(--brand-black);
+    font-weight: 600;
+}
+
+.highlight-item i {
+    color: var(--brand-red);
+    font-size: 18px;
+}
+
+/* 8. OUR COMMITMENT */
+.commitment-section {
+    background: var(--brand-white);
+    padding: 80px 0;
+}
+
+.commitment-heading {
+    max-width: 750px;
+    margin: 0 auto;
+}
+
+.commitment-heading p {
+    color: var(--medium-grey);
+    font-size: 17px;
+}
+
+.commitment-card {
+    height: 100%;
+    padding: 35px 25px;
+    text-align: center;
+    background: var(--brand-white);
+    border: 1px solid #eeeeee;
+    border-bottom: 4px solid var(--brand-red);
+    border-radius: 12px;
+    box-shadow: 0 8px 25px rgba(0,0,0,.05);
+    transition: .3s;
+}
+
+.commitment-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 15px 30px rgba(0,0,0,.10);
+}
+
+.commitment-icon {
+    width: 65px;
+    height: 65px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0 auto 20px;
+    border-radius: 50%;
+    background: var(--brand-red);
+    color: var(--brand-white);
+    font-size: 27px;
+}
+
+.commitment-card:nth-child(2) {
+    border-bottom-color: var(--brand-yellow);
+}
+
+.commitment-card h4 {
+    color: var(--brand-black);
+    font-weight: 700;
+    margin-bottom: 12px;
+}
+
+.commitment-card p {
+    color: var(--medium-grey);
+    margin-bottom: 0;
+}
+
+/* 9. CALL TO ACTION */
+.about-cta {
+    padding: 75px 15px;
+    color: var(--brand-white);
+    background: var(--brand-red);
+    border-top: 6px solid var(--brand-yellow);
+}
+
+.about-cta span {
+    color: var(--brand-yellow);
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.about-cta h2 {
+    color: var(--brand-white);
+    font-size: clamp(30px, 4vw, 42px);
+    font-weight: 800;
+    margin: 12px 0;
+}
+
+.about-cta p {
+    max-width: 650px;
+    margin: 0 auto 25px;
+    color: var(--brand-white);
+    font-size: 17px;
+}
+
+.cta-btn {
+    display: inline-block;
+    padding: 12px 25px;
+    background: var(--brand-yellow);
+    border: 2px solid var(--brand-yellow);
+    border-radius: 5px;
+    color: var(--brand-black);
+    text-decoration: none;
+    font-weight: 700;
+    transition: .3s;
+}
+
+.cta-btn:hover {
+    background: var(--brand-black);
+    border-color: var(--brand-black);
+    color: var(--brand-white);
+}
+
+/* 10. FOOTER */
+.footer {
+    background: var(--brand-black);
+    color: #dddddd;
+    padding: 60px 0 20px;
+    border-top: 5px solid var(--brand-yellow);
+}
+
+.footer-logo {
+    width: 85px;
+    height: 75px;
+    object-fit: contain;
+    background: var(--brand-white);
+    padding: 5px;
+    border-radius: 5px;
+}
+
+.footer-description {
+    max-width: 300px;
+    margin-top: 18px;
+}
+
+.footer h5 {
+    color: var(--brand-yellow);
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+.footer a {
+    display: block;
+    color: #dddddd;
+    text-decoration: none;
+    margin-bottom: 10px;
+    transition: .3s;
+}
+
+.footer a:hover {
+    color: var(--brand-yellow);
+}
+
+.footer p {
+    font-size: 14px;
+}
+
+.social-links {
+    display: flex;
+    gap: 18px;
+}
+
+.social-links a {
+    font-size: 20px;
+}
+
+.footer hr {
+    border-color: #777777;
+    margin-top: 35px;
+}
+
+.copyright {
+    color: #bbbbbb;
+    font-size: 13px;
+}
+
+/* 11. TABLET RESPONSIVENESS */
+@media (max-width: 991px) {
+
+    .navbar .nav-link {
+        margin: 5px 0;
+    }
+
+    .navbar .btn-brand {
+        margin-top: 10px;
+    }
+
+    .about-card {
+        padding: 30px 25px;
+    }
+
+    .about-card h4 {
+        font-size: 22px;
+    }
+
+    .about-card p {
+        font-size: 16px;
+    }
+
+    .who-image img {
+        height: 350px;
+    }
+}
+
+/* 12. MOBILE RESPONSIVENESS */
+@media (max-width: 576px) {
+
+    .about-hero {
+        padding: 70px 15px;
+    }
+
+    .about-section,
+    .who-section,
+    .commitment-section {
+        padding: 55px 0;
+    }
+
+    .about-heading p {
+        font-size: 16px;
+    }
+
+    .about-card {
+        min-height: auto;
+        padding: 30px;
+    }
+
+    .who-image img {
+        height: 280px;
+    }
+
+    .about-cta {
+        padding: 60px 15px;
+    }
+
+    .footer {
+        padding-top: 45px;
+    }
+}
+

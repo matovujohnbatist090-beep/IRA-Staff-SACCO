@@ -1,0 +1,684 @@
+
+/* =====================================
+   IRA STAFF SACCO MEMBERSHIP PAGE
+===================================== */
+
+/* CORE BRAND COLOURS */
+:root {
+    --brand-red: #D71920;
+    --brand-yellow: #F2C300;
+    --brand-black: #171717;
+    --brand-white: #FFFFFF;
+    --light-grey: #F7F7F7;
+    --medium-grey: #777777;
+    --dark-grey: #444444;
+}
+
+/* GENERAL */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    color: var(--dark-grey);
+    background: var(--brand-white);
+    line-height: 1.7;
+}
+
+/* NAVBAR */
+.navbar {
+    background: var(--brand-white);
+    padding: 12px 0;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, .07);
+}
+
+.nav-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+
+.logo {
+    width: 127px;
+    height: 75px;
+    object-fit: contain;
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.nav-links a {
+    color: var(--brand-black);
+    font-weight: 600;
+    text-decoration: none;
+    transition: .3s;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+    color: var(--brand-red);
+}
+
+#menu-toggle {
+    display: none;
+}
+
+.menu-icon {
+    display: none;
+    color: var(--brand-red);
+    font-size: 30px;
+    cursor: pointer;
+}
+
+.btn-brand {
+    display: inline-block;
+    padding: 11px 22px;
+    background: var(--brand-red);
+    border: 2px solid var(--brand-red);
+    color: var(--brand-white) !important;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: 600;
+    transition: .3s;
+}
+
+.btn-brand:hover {
+    background: var(--brand-black);
+    border-color: var(--brand-black);
+}
+
+/* HERO */
+.membership-hero {
+    padding: 100px 15px;
+    color: var(--brand-white);
+    background:
+        linear-gradient(rgba(23, 23, 23, .88), rgba(23, 23, 23, .88)),
+        url("../images/image copy.png") center/cover no-repeat;
+    border-bottom: 5px solid var(--brand-yellow);
+}
+
+.hero-label {
+    color: var(--brand-yellow);
+    font-size: 14px;
+    font-weight: 700;
+    letter-spacing: 3px;
+}
+
+.membership-hero h1 {
+    color: var(--brand-white);
+    font-size: clamp(34px, 5vw, 54px);
+    font-weight: 800;
+    max-width: 850px;
+    margin: 15px auto;
+}
+
+.membership-hero p {
+    color: #eeeeee;
+    font-size: 18px;
+    max-width: 700px;
+    margin: 0 auto 25px;
+}
+
+.hero-btn {
+    display: inline-block;
+    padding: 12px 24px;
+    background: var(--brand-yellow);
+    color: var(--brand-black);
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: 700;
+    transition: .3s;
+}
+
+.hero-btn:hover {
+    background: var(--brand-red);
+    color: var(--brand-white);
+}
+
+.breadcrumb-links {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    margin-top: 22px;
+    color: var(--brand-white);
+}
+
+.breadcrumb-links a {
+    color: var(--brand-yellow);
+    text-decoration: none;
+}
+
+/* SECTION HEADINGS */
+.section-label {
+    color: var(--brand-red);
+    font-size: 14px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.section-title {
+    color: var(--brand-black);
+    font-size: clamp(29px, 4vw, 39px);
+    font-weight: 800;
+    margin: 13px 0;
+}
+
+.section-heading {
+    max-width: 750px;
+    margin: 0 auto;
+}
+
+.section-heading p {
+    color: var(--medium-grey);
+    font-size: 17px;
+}
+
+/* INTRODUCTION */
+.membership-intro {
+    padding: 70px 0;
+    background: var(--brand-white);
+}
+
+.intro-text {
+    max-width: 780px;
+    margin: 15px auto 0;
+    color: var(--medium-grey);
+    font-size: 18px;
+}
+
+/* BENEFITS */
+.benefits-section {
+    padding: 80px 0;
+    background: var(--light-grey);
+}
+
+.benefit-card {
+    height: 100%;
+    min-height: 250px;
+    padding: 35px 25px;
+    background: var(--brand-white);
+    border: 1px solid #eeeeee;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, .05);
+    transition: .3s;
+}
+
+.benefit-card:hover {
+    transform: translateY(-7px);
+    border-color: var(--brand-red);
+    box-shadow: 0 15px 35px rgba(0, 0, 0, .10);
+}
+
+.benefit-card i {
+    display: block;
+    color: var(--brand-red);
+    font-size: 32px;
+    margin-bottom: 18px;
+}
+
+.benefit-card h4 {
+    color: var(--brand-black);
+    font-size: 22px;
+    font-weight: 700;
+    margin-bottom: 12px;
+}
+
+.benefit-card p {
+    color: var(--medium-grey);
+    font-size: 16px;
+    margin-bottom: 0;
+}
+
+/* REQUIREMENTS */
+.requirements-section {
+    padding: 80px 0;
+    background: var(--brand-white);
+}
+
+.requirements-section .section-title {
+    line-height: 1.25;
+}
+
+.requirements-section .col-lg-6 > p {
+    color: var(--medium-grey);
+}
+
+.requirement-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    margin: 17px 0;
+    color: var(--brand-black);
+    font-weight: 500;
+}
+
+.requirement-item i {
+    color: var(--brand-red);
+    font-size: 19px;
+    margin-top: 3px;
+}
+
+.requirements-note {
+    margin-top: 20px;
+    font-size: 14px;
+    font-style: italic;
+}
+
+.requirements-card {
+    padding: 45px 35px;
+    text-align: center;
+    background: var(--light-grey);
+    border-radius: 15px;
+    border-bottom: 5px solid var(--brand-red);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, .06);
+}
+
+.requirements-icon {
+    width: 75px;
+    height: 75px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 20px;
+    background: var(--brand-red);
+    color: var(--brand-white);
+    border-radius: 50%;
+    font-size: 32px;
+}
+
+.requirements-card h3 {
+    color: var(--brand-black);
+    font-weight: 800;
+    margin-bottom: 15px;
+}
+
+.requirements-card p {
+    color: var(--medium-grey);
+    margin-bottom: 25px;
+}
+
+/* MEMBERSHIP PROCESS */
+.process-section {
+    padding: 80px 0;
+    background: var(--light-grey);
+}
+
+.process-card {
+    position: relative;
+    height: 100%;
+    min-height: 245px;
+    padding: 35px 25px;
+    text-align: center;
+    background: var(--brand-white);
+    border: 1px solid #eeeeee;
+    border-radius: 13px;
+    transition: .3s;
+}
+
+.process-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 12px 30px rgba(0, 0, 0, .08);
+}
+
+.step-number {
+    position: absolute;
+    top: 12px;
+    right: 16px;
+    color: #dddddd;
+    font-size: 25px;
+    font-weight: 800;
+}
+
+.process-card > i {
+    display: block;
+    color: var(--brand-red);
+    font-size: 34px;
+    margin: 12px 0 18px;
+}
+
+.process-card h4 {
+    color: var(--brand-black);
+    font-weight: 700;
+    margin-bottom: 12px;
+}
+
+.process-card p {
+    color: var(--medium-grey);
+    font-size: 15px;
+}
+
+/* APPLICATION FORM */
+.application-section {
+    padding: 80px 0;
+    background: var(--brand-white);
+    scroll-margin-top: 90px;
+}
+
+.application-wrapper {
+    max-width: 900px;
+    margin: 35px auto 0;
+    padding: 45px;
+    background: var(--brand-white);
+    border: 1px solid #eeeeee;
+    border-radius: 15px;
+    box-shadow: 0 12px 35px rgba(0, 0, 0, .07);
+}
+
+.form-heading {
+    margin-bottom: 30px;
+    padding-bottom: 20px;
+    border-bottom: 1px solid #eeeeee;
+}
+
+.form-heading h3 {
+    color: var(--brand-black);
+    font-weight: 800;
+}
+
+.form-heading p {
+    color: var(--medium-grey);
+    margin-bottom: 0;
+}
+
+.form-subheading {
+    color: var(--brand-black);
+    font-weight: 700;
+    margin: 25px 0 18px;
+}
+
+.form-subheading i {
+    color: var(--brand-red);
+    margin-right: 8px;
+}
+
+.form-label {
+    color: var(--brand-black);
+    font-weight: 600;
+    margin-bottom: 8px;
+}
+
+.form-control,
+.form-select {
+    min-height: 48px;
+    border: 1px solid #dddddd;
+    border-radius: 6px;
+    padding: 11px 14px;
+    color: var(--dark-grey);
+}
+
+textarea.form-control {
+    min-height: 120px;
+}
+
+.form-control:focus,
+.form-select:focus {
+    border-color: var(--brand-red);
+    box-shadow: 0 0 0 3px rgba(215, 25, 32, .10);
+}
+
+.form-check-input:checked {
+    background-color: var(--brand-red);
+    border-color: var(--brand-red);
+}
+
+.form-check-input:focus {
+    border-color: var(--brand-red);
+    box-shadow: 0 0 0 3px rgba(215, 25, 32, .12);
+}
+
+.form-check-label {
+    color: var(--dark-grey);
+}
+
+.submit-btn {
+    padding: 13px 20px;
+    background: var(--brand-red);
+    border-color: var(--brand-red);
+    font-weight: 700;
+}
+
+.submit-btn:hover {
+    background: var(--brand-black);
+    border-color: var(--brand-black);
+}
+
+/* CALL TO ACTION */
+.membership-cta {
+    padding: 75px 0 85px;
+    color: var(--brand-white);
+    background: var(--brand-red);
+    border-bottom: 6px solid var(--brand-yellow);
+    text-align: center;
+}
+
+.cta-text {
+    max-width: 950px;
+    margin: 0 auto 40px;
+    color: var(--brand-white);
+    font-size: 23px;
+    line-height: 1.8;
+}
+
+.cta-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    padding: 20px 40px;
+    background: var(--brand-yellow);
+    color: var(--brand-black);
+    border: 2px solid var(--brand-yellow);
+    border-radius: 7px;
+    text-decoration: none;
+    font-size: 22px;
+    font-weight: 700;
+    transition: .3s;
+}
+
+.cta-btn:hover {
+    background: var(--brand-black);
+    border-color: var(--brand-black);
+    color: var(--brand-white);
+}
+
+/* FOOTER */
+.footer {
+    padding: 85px 0 25px;
+    background: var(--brand-black);
+    color: #dddddd;
+    border-top: 5px solid var(--brand-yellow);
+}
+
+.footer .container {
+    max-width: 1700px;
+}
+
+.footer-logo {
+    display: block;
+    width: 127px;
+    height: 114px;
+    object-fit: contain;
+    padding: 7px;
+    background: var(--brand-white);
+    border-radius: 7px;
+}
+
+.footer-description {
+    max-width: 370px;
+    margin-top: 25px;
+    color: #dddddd;
+    font-size: 20px;
+    line-height: 1.8;
+}
+
+.footer h5 {
+    color: var(--brand-yellow);
+    font-size: 30px;
+    font-weight: 700;
+    margin-bottom: 28px;
+}
+
+.footer a {
+    display: block;
+    width: fit-content;
+    color: #dddddd;
+    text-decoration: none;
+    font-size: 22px;
+    margin-bottom: 13px;
+    transition: .3s;
+}
+
+.footer a:hover {
+    color: var(--brand-yellow);
+}
+
+.footer p {
+    color: #dddddd;
+    font-size: 21px;
+    margin-bottom: 15px;
+}
+
+.footer p a {
+    display: inline;
+    width: auto;
+    margin: 0;
+}
+
+.footer p i {
+    margin-right: 7px;
+}
+
+.social-links {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+    margin-top: 25px;
+}
+
+.footer .social-links a {
+    display: inline-flex;
+    align-items: center;
+    width: auto;
+    margin: 0;
+    font-size: 30px;
+}
+
+.footer hr {
+    border-color: #777777;
+    margin-top: 55px;
+    margin-bottom: 20px;
+}
+
+.footer .copyright {
+    color: #bbbbbb;
+    font-size: 14px;
+}
+
+/* TABLET */
+@media (max-width: 991px) {
+
+    .menu-icon {
+        display: block;
+    }
+
+    .nav-links {
+        display: none;
+        flex-direction: column;
+        align-items: flex-start;
+        width: 100%;
+        gap: 15px;
+        padding: 20px 0;
+    }
+
+    #menu-toggle:checked ~ .nav-links {
+        display: flex;
+    }
+
+    .benefit-card {
+        min-height: 220px;
+    }
+
+    .application-wrapper {
+        padding: 35px;
+    }
+}
+
+/* MOBILE */
+@media (max-width: 576px) {
+
+    .membership-hero {
+        padding: 70px 15px;
+    }
+
+    .membership-intro,
+    .benefits-section,
+    .requirements-section,
+    .process-section,
+    .application-section {
+        padding: 55px 0;
+    }
+
+    .benefit-card,
+    .process-card {
+        min-height: auto;
+        padding: 30px 25px;
+    }
+
+    .requirements-card {
+        padding: 35px 25px;
+    }
+
+    .application-wrapper {
+        padding: 25px 18px;
+    }
+
+    .membership-cta {
+        padding: 55px 18px;
+    }
+
+    .cta-text {
+        font-size: 18px;
+        margin-bottom: 28px;
+    }
+
+    .cta-btn {
+        padding: 14px 25px;
+        font-size: 16px;
+    }
+
+    .footer {
+        padding: 55px 0 20px;
+    }
+
+    .footer h5 {
+        font-size: 21px;
+        margin-bottom: 18px;
+    }
+
+    .footer-description {
+        font-size: 16px;
+    }
+
+    .footer a,
+    .footer p {
+        font-size: 16px;
+    }
+
+    .footer hr {
+        margin-top: 30px;
+    }
+}
